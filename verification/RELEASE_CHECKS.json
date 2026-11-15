@@ -1,0 +1,39 @@
+{
+  "version": "1.0.0",
+  "paper_pages": 4,
+  "paper_sha256": "5a64f5f61926cbaa368c143aa9f2dd1e59c06a1abdaba15bfe0357e8b22b6562",
+  "pdf_author": "Yan-cheng Lin",
+  "fonts_embedded": {
+    "/IHAIZV+LMRoman17-Regular": true,
+    "/BZIVMZ+LMRoman12-Regular": true,
+    "/IXFAWU+LMRoman8-Regular": true,
+    "/TQTHRL+LMRoman10-Regular": true,
+    "/YEUUOC+LMMono10-Regular": true,
+    "/AKHCZK+LMRoman10-Bold": true,
+    "/VDVGTR+LMRoman10-Regular": true,
+    "/CAFSZL+LMMathItalic10-Regular": true,
+    "/DDIEWW+LMRoman12-Bold": true,
+    "/FKPJSN+EUFM10": true,
+    "/PVTTLK+LMMathSymbols10-Regular": true,
+    "/JAGKKY+LMMathItalic8-Regular": true,
+    "/NOMARO+LMMathExtension10-Regular": true,
+    "/KPXLOM+LMRoman8-Regular": true,
+    "/UTACNV+LMRoman6-Regular": true,
+    "/FZDNHS+LMRoman9-Regular": true,
+    "/DZGKAF+LMRoman10-Italic": true,
+    "/GJMHKB+MSBM10": true
+  },
+  "visual_review": "All rendered pages inspected; selected pages inspected at full rendering size.",
+  "tex_compiler": "Tectonic 0.17.0",
+  "proof_sources": 17,
+  "lean_receipt": "current/receipt.json",
+  "proof_source_hashes_match": true,
+  "public_archive": "Explicit allowlist; excludes caches, private sources and local author-identity evidence.",
+  "github_workflow_status": "Prepared; not yet executed on GitHub.",
+  "author_identity": {
+    "orcid": "https://orcid.org/0009-0000-8474-1268",
+    "email": "lin522026298@outlook.com",
+    "pdf_text_and_link_targets_checked": true,
+    "citation_and_zenodo_metadata_checked": true
+  }
+}

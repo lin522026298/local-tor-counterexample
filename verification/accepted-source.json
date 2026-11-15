@@ -1,0 +1,55 @@
+{
+  "title": "A counterexample to local Tor-length bounds",
+  "main_declaration": "Gerstenhaber.LocalTorCounterexample.Counterexample16.actual_local_tor_counterexample",
+  "target": "Gerstenhaber.LocalTorCounterexample.Counterexample16Audit",
+  "audit_source": "Gerstenhaber/LocalTorCounterexample/Counterexample16Audit.lean",
+  "fresh_sources": [
+    "Gerstenhaber/LocalTorCounterexample/Counterexample16.lean"
+  ],
+  "toolchain": "leanprover/lean4:v4.36.0-rc2",
+  "mathlib_rev": "07977d2921637684e9ecdf70fc1927570233637d",
+  "project_source_sha256": {
+    "Gerstenhaber/CanonicalSyzygy/KoszulThree.lean": "3ac0de26d59790b8acf09766271015934fce65afe9c21910b0ed204b589a5f7e",
+    "Gerstenhaber/DP2/LinearRow/OperatorResolution.lean": "c9d00e2208fcd9e3a133b42b1078a11763216586b4f6e26ab688581251623e3a",
+    "Gerstenhaber/DP2/LinearRow/ProjectiveSyzygy.lean": "bcbd9918408c090aa96ce44d8e3ddafa9c6cdd79f0336ccee3546bddc94988a3",
+    "Gerstenhaber/LocalTorCounterexample/ActualQuotient16.lean": "8da24991e0c746939d63ac9be16133eb0b44a2d785bd4390abbb96c292410391",
+    "Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean": "00b5e3c03739f5e482b15719cdbca047d0e47324e23be794a1e875c05157eaed",
+    "Gerstenhaber/LocalTorCounterexample/CommonQuotient16.lean": "c752a8f68337c785db5d4ed69e595a3d8cca0948578e24c8bcfec77f8b4ec11b",
+    "Gerstenhaber/LocalTorCounterexample/Counterexample16.lean": "385d7509782873c977941524f434c7773b899cc6647f5b0da14dfb6282e3712c",
+    "Gerstenhaber/LocalTorCounterexample/Counterexample16Audit.lean": "2b9536b0b39937310e7f8d31e35e4e177db1012a3ae5daf875fb932d5954a0bb",
+    "Gerstenhaber/LocalTorCounterexample/FiniteData16.lean": "1c30b5dafd5407a5a5d20c0a0372849a59a3c72649f7f17a2498f10cf413129d",
+    "Gerstenhaber/LocalTorCounterexample/FiniteKoszul16.lean": "527a134b0f567859ed712674c4169b88455800e7e5ff9dfc44a3f00654084f5c",
+    "Gerstenhaber/LocalTorCounterexample/HomogeneousRegularSource.lean": "dec287bd5e9e0a04275e078053c736507b5b27dff035bae8ac8ab859bf332c7a",
+    "Gerstenhaber/LocalTorCounterexample/KoszulResolution.lean": "749a31cadbe8a821d7f202750a675b9a3fa5d501726cf034e5ac2446716f46d3",
+    "Gerstenhaber/LocalTorCounterexample/KoszulResolutionDimensions.lean": "85f868f24a428bcbcf2c831ccd7f5f4d64511fd57d2a62a115a02a06a30d14f7",
+    "Gerstenhaber/LocalTorCounterexample/LengthBridge16.lean": "0dece2f11015617d626ed62cdb9c95bbda7b163256ec5ffbbeb1b7e2a09b0429",
+    "Gerstenhaber/LocalTorCounterexample/Model16.lean": "fd977acaa44e916e04dc6391e827ea6013fc9bfd24761822d2855e2ecd85a8ca",
+    "Gerstenhaber/LocalTorCounterexample/Model16Data.lean": "185a0890c3d7096737f5146b561fc849ae0f76019d26fc8a23eec7f6934cbf0d",
+    "Gerstenhaber/LocalTorCounterexample/RegularSource.lean": "560d5c83049c937e19c581ed8e2deabc67790dfe3bece6f1fdb73629d050a99a"
+  },
+  "expected_axiom_declarations": [
+    "Gerstenhaber.LocalTorCounterexample.Counterexample16.actualTorOne_length",
+    "Gerstenhaber.LocalTorCounterexample.Counterexample16.actualTorOne_lt_three_common",
+    "Gerstenhaber.LocalTorCounterexample.Counterexample16.actualTor_finite_rat",
+    "Gerstenhaber.LocalTorCounterexample.Counterexample16.actualTor_length_high",
+    "Gerstenhaber.LocalTorCounterexample.Counterexample16.actualTor_length_table",
+    "Gerstenhaber.LocalTorCounterexample.Counterexample16.actualTor_total_length",
+    "Gerstenhaber.LocalTorCounterexample.Counterexample16.actualTor_total_lt_bound",
+    "Gerstenhaber.LocalTorCounterexample.Counterexample16.actual_local_tor_counterexample",
+    "Gerstenhaber.LocalTorCounterexample.Counterexample16.commonQuotient_length_eight",
+    "Gerstenhaber.LocalTorCounterexample.Counterexample16.local_tor_one_lower_bound_false",
+    "Gerstenhaber.LocalTorCounterexample.Counterexample16.local_tor_total_lower_bound_false"
+  ],
+  "historical_accepted_at_utc": "2026-11-10T00:47:22.837851+00:00",
+  "historical_receipt_sha256": "5afd878a41dfd47ae19966642ea4785654ac81c56c22814a2bfd8c95b61e1f0e",
+  "historical_standard_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "config_sha256": {
+    "lean-toolchain": "11c697aebe5b539d74f5069e497a588e7dfab1c4eeb74313f28357e351c55ca3",
+    "lake-manifest.json": "7619243bb824c928b94de0be435df73bdd1cd6213e8c32151f3e0a1666bbff80",
+    "lakefile.lean": "13bb8b6a2a20aac65d60bb5284e6d9f1653d496be6f5915975c32b9ea5c565a8"
+  }
+}

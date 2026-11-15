@@ -1,0 +1,64 @@
+{
+  "resource_type": {
+    "id": "publication-preprint"
+  },
+  "title": "A counterexample to local Tor-length bounds",
+  "creators": [
+    {
+      "person_or_org": {
+        "type": "personal",
+        "given_name": "Yan-cheng",
+        "family_name": "Lin",
+        "identifiers": [
+          {
+            "scheme": "orcid",
+            "identifier": "0009-0000-8474-1268"
+          }
+        ]
+      },
+      "affiliations": [
+        {
+          "name": "Department of Medical Oncology, Lu’an Hospital of Traditional Chinese Medicine Affiliated to Anhui University of Chinese Medicine, Lu’an, China"
+        }
+      ]
+    }
+  ],
+  "description": "Two complete-intersection ideals in Q[x,y,z,w]_(x,y,z,w) have common quotient length 8 and Tor lengths (8,22,22,8), with higher Tor zero. The example answers the degreewise and total local Tor-length questions of Fernandez Boix and Lima Pereira negatively. The paper, TeX sources, pinned Lean 4 proof companion, statement map and verification record are included. Paper and TeX sources: CC BY 4.0. Lean sources and verification tools: MIT. Correspondence: lin522026298@outlook.com. The author conducted this research independently.",
+  "version": "1.0.0",
+  "subjects": [
+    {
+      "subject": "commutative algebra"
+    },
+    {
+      "subject": "Lean 4"
+    },
+    {
+      "subject": "formal proof"
+    },
+    {
+      "subject": "Tor modules"
+    },
+    {
+      "subject": "Koszul homology"
+    },
+    {
+      "subject": "complete intersection"
+    },
+    {
+      "subject": "counterexample"
+    }
+  ],
+  "languages": [
+    {
+      "id": "eng"
+    }
+  ],
+  "rights": [
+    {
+      "id": "cc-by-4.0"
+    },
+    {
+      "id": "mit"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+.lake/
+.DS_Store
+__pycache__/
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+
+# Fresh local and CI reports; retained GitHub artifacts identify each commit.
+verification/current/

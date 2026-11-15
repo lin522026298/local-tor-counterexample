@@ -1,0 +1,477 @@
+⚠ [6535/6611] Replayed Gerstenhaber.DP2.LinearRow.ProjectiveSyzygy
+warning: Gerstenhaber/DP2/LinearRow/ProjectiveSyzygy.lean:57:11: Variable name `v` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _v
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Gerstenhaber/DP2/LinearRow/ProjectiveSyzygy.lean:58:12: Variable name `v` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _v
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Gerstenhaber/DP2/LinearRow/ProjectiveSyzygy.lean:59:11: Variable name `v` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _v
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Gerstenhaber/DP2/LinearRow/ProjectiveSyzygy.lean:59:13: Variable name `w` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _w
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Gerstenhaber/DP2/LinearRow/ProjectiveSyzygy.lean:60:12: Variable name `b` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _b
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Gerstenhaber/DP2/LinearRow/ProjectiveSyzygy.lean:60:14: Variable name `v` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _v
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [6537/6611] Replayed Gerstenhaber.DP2.LinearRow.OperatorResolution
+warning: Gerstenhaber/DP2/LinearRow/OperatorResolution.lean:228:24: This simp argument is unused:
+  Nat.add_assoc
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [pow_succ', Nat.add_comm, Nat.add_left_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [6810/6829] Replayed Gerstenhaber.LocalTorCounterexample.ActualRanks16
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:94:49: This simp argument is unused:
+  Matrix.fromCols
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LinearMap.toMatrix_apply, tripleBasis, Module.Basis.prod_apply, D1_apply, basis_eq_basisWord,
+    ← regular_apply, row3, V]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:97:51: This simp argument is unused:
+  Matrix.fromCols
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LinearMap.toMatrix_apply, tripleBasis, Module.Basis.prod_apply, D1_apply, basis_eq_basisWord,
+    ← regular_apply, row3, T, U]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:104:43: This simp argument is unused:
+  ← regular_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LinearMap.toMatrix_apply, tripleBasis, Module.Basis.prod_apply, middleMap_apply, basis_eq_basisWord,
+    skew3, row3, Matrix.fromRows, Matrix.of, Sum.elim, Matrix.fromCols, V, T, U]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:104:67: This simp argument is unused:
+  row3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LinearMap.toMatrix_apply, tripleBasis, Module.Basis.prod_apply, middleMap_apply, basis_eq_basisWord,
+    ← regular_apply, skew3, Matrix.fromRows, Matrix.of, Sum.elim, Matrix.fromCols, V, T, U]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:105:6: This simp argument is unused:
+  Matrix.fromRows
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LinearMap.toMatrix_apply, tripleBasis, Module.Basis.prod_apply, middleMap_apply, basis_eq_basisWord,
+    ← regular_apply, skew3, row3, Matrix.of, Sum.elim, Matrix.fromCols, V, T, U]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:105:23: This simp argument is unused:
+  Matrix.of
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LinearMap.toMatrix_apply, tripleBasis, Module.Basis.prod_apply, middleMap_apply, basis_eq_basisWord,
+    ← regular_apply, skew3, row3, Matrix.fromRows, Sum.elim, Matrix.fromCols, V, T, U]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:105:44: This simp argument is unused:
+  Matrix.fromCols
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LinearMap.toMatrix_apply, tripleBasis, Module.Basis.prod_apply, middleMap_apply, basis_eq_basisWord,
+    ← regular_apply, skew3, row3, Matrix.fromRows, Matrix.of, Sum.elim, V, T, U]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:105:61: This simp argument is unused:
+  V
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LinearMap.toMatrix_apply, tripleBasis, Module.Basis.prod_apply, middleMap_apply, basis_eq_basisWord,
+    ← regular_apply, skew3, row3, Matrix.fromRows, Matrix.of, Sum.elim, Matrix.fromCols, T, U]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:105:64: This simp argument is unused:
+  T
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LinearMap.toMatrix_apply, tripleBasis, Module.Basis.prod_apply, middleMap_apply, basis_eq_basisWord,
+    ← regular_apply, skew3, row3, Matrix.fromRows, Matrix.of, Sum.elim, Matrix.fromCols, V, U]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:105:67: This simp argument is unused:
+  U
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LinearMap.toMatrix_apply, tripleBasis, Module.Basis.prod_apply, middleMap_apply, basis_eq_basisWord,
+    ← regular_apply, skew3, row3, Matrix.fromRows, Matrix.of, Sum.elim, Matrix.fromCols, V, T]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:108:69: This simp argument is unused:
+  row3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LinearMap.toMatrix_apply, tripleBasis, Module.Basis.prod_apply, middleMap_apply, basis_eq_basisWord,
+    ← regular_apply, skew3, Matrix.fromRows, Matrix.of, Sum.elim, Matrix.fromCols, V, T, U]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:109:8: This simp argument is unused:
+  Matrix.fromRows
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LinearMap.toMatrix_apply, tripleBasis, Module.Basis.prod_apply, middleMap_apply, basis_eq_basisWord,
+    ← regular_apply, skew3, row3, Matrix.of, Sum.elim, Matrix.fromCols, V, T, U]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:109:25: This simp argument is unused:
+  Matrix.of
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LinearMap.toMatrix_apply, tripleBasis, Module.Basis.prod_apply, middleMap_apply, basis_eq_basisWord,
+    ← regular_apply, skew3, row3, Matrix.fromRows, Sum.elim, Matrix.fromCols, V, T, U]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:109:46: This simp argument is unused:
+  Matrix.fromCols
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LinearMap.toMatrix_apply, tripleBasis, Module.Basis.prod_apply, middleMap_apply, basis_eq_basisWord,
+    ← regular_apply, skew3, row3, Matrix.fromRows, Matrix.of, Sum.elim, V, T, U]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:109:69: This simp argument is unused:
+  U
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LinearMap.toMatrix_apply, tripleBasis, Module.Basis.prod_apply, middleMap_apply, basis_eq_basisWord,
+    ← regular_apply, skew3, row3, Matrix.fromRows, Matrix.of, Sum.elim, Matrix.fromCols, V, T]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:112:69: This simp argument is unused:
+  row3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LinearMap.toMatrix_apply, tripleBasis, Module.Basis.prod_apply, middleMap_apply, basis_eq_basisWord,
+    ← regular_apply, skew3, Matrix.fromRows, Matrix.of, Sum.elim, Matrix.fromCols, V, T, U]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:113:8: This simp argument is unused:
+  Matrix.fromRows
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LinearMap.toMatrix_apply, tripleBasis, Module.Basis.prod_apply, middleMap_apply, basis_eq_basisWord,
+    ← regular_apply, skew3, row3, Matrix.of, Sum.elim, Matrix.fromCols, V, T, U]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:113:25: This simp argument is unused:
+  Matrix.of
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LinearMap.toMatrix_apply, tripleBasis, Module.Basis.prod_apply, middleMap_apply, basis_eq_basisWord,
+    ← regular_apply, skew3, row3, Matrix.fromRows, Sum.elim, Matrix.fromCols, V, T, U]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:113:46: This simp argument is unused:
+  Matrix.fromCols
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LinearMap.toMatrix_apply, tripleBasis, Module.Basis.prod_apply, middleMap_apply, basis_eq_basisWord,
+    ← regular_apply, skew3, row3, Matrix.fromRows, Matrix.of, Sum.elim, V, T, U]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:113:69: This simp argument is unused:
+  U
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LinearMap.toMatrix_apply, tripleBasis, Module.Basis.prod_apply, middleMap_apply, basis_eq_basisWord,
+    ← regular_apply, skew3, row3, Matrix.fromRows, Matrix.of, Sum.elim, Matrix.fromCols, V, T]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:116:69: This simp argument is unused:
+  row3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LinearMap.toMatrix_apply, tripleBasis, Module.Basis.prod_apply, middleMap_apply, basis_eq_basisWord,
+    ← regular_apply, skew3, Matrix.fromRows, Matrix.of, Sum.elim, Matrix.fromCols, V, T, U]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:117:8: This simp argument is unused:
+  Matrix.fromRows
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LinearMap.toMatrix_apply, tripleBasis, Module.Basis.prod_apply, middleMap_apply, basis_eq_basisWord,
+    ← regular_apply, skew3, row3, Matrix.of, Sum.elim, Matrix.fromCols, V, T, U]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:117:25: This simp argument is unused:
+  Matrix.of
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LinearMap.toMatrix_apply, tripleBasis, Module.Basis.prod_apply, middleMap_apply, basis_eq_basisWord,
+    ← regular_apply, skew3, row3, Matrix.fromRows, Sum.elim, Matrix.fromCols, V, T, U]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:117:46: This simp argument is unused:
+  Matrix.fromCols
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LinearMap.toMatrix_apply, tripleBasis, Module.Basis.prod_apply, middleMap_apply, basis_eq_basisWord,
+    ← regular_apply, skew3, row3, Matrix.fromRows, Matrix.of, Sum.elim, V, T, U]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:117:63: This simp argument is unused:
+  V
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LinearMap.toMatrix_apply, tripleBasis, Module.Basis.prod_apply, middleMap_apply, basis_eq_basisWord,
+    ← regular_apply, skew3, row3, Matrix.fromRows, Matrix.of, Sum.elim, Matrix.fromCols, T, U]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:117:66: This simp argument is unused:
+  T
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LinearMap.toMatrix_apply, tripleBasis, Module.Basis.prod_apply, middleMap_apply, basis_eq_basisWord,
+    ← regular_apply, skew3, row3, Matrix.fromRows, Matrix.of, Sum.elim, Matrix.fromCols, V, U]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:122:49: This simp argument is unused:
+  Module.Basis.prod_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LinearMap.toMatrix_apply, tripleBasis, stackMap_apply, basis_eq_basisWord, ← regular_apply, col3,
+    Matrix.fromRows, Matrix.of, Sum.elim, V]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:123:65: This simp argument is unused:
+  Matrix.fromRows
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LinearMap.toMatrix_apply, tripleBasis, Module.Basis.prod_apply, stackMap_apply, basis_eq_basisWord,
+    ← regular_apply, col3, Matrix.of, Sum.elim, V]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:123:82: This simp argument is unused:
+  Matrix.of
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LinearMap.toMatrix_apply, tripleBasis, Module.Basis.prod_apply, stackMap_apply, basis_eq_basisWord,
+    ← regular_apply, col3, Matrix.fromRows, Sum.elim, V]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:123:93: This simp argument is unused:
+  Sum.elim
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LinearMap.toMatrix_apply, tripleBasis, Module.Basis.prod_apply, stackMap_apply, basis_eq_basisWord,
+    ← regular_apply, col3, Matrix.fromRows, Matrix.of, V]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:125:51: This simp argument is unused:
+  Module.Basis.prod_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LinearMap.toMatrix_apply, tripleBasis, stackMap_apply, basis_eq_basisWord, ← regular_apply, col3,
+    Matrix.fromRows, Matrix.of, Sum.elim, T, U]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:126:67: This simp argument is unused:
+  Matrix.fromRows
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LinearMap.toMatrix_apply, tripleBasis, Module.Basis.prod_apply, stackMap_apply, basis_eq_basisWord,
+    ← regular_apply, col3, Matrix.of, Sum.elim, T, U]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:126:84: This simp argument is unused:
+  Matrix.of
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LinearMap.toMatrix_apply, tripleBasis, Module.Basis.prod_apply, stackMap_apply, basis_eq_basisWord,
+    ← regular_apply, col3, Matrix.fromRows, Sum.elim, T, U]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:126:95: This simp argument is unused:
+  Sum.elim
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [LinearMap.toMatrix_apply, tripleBasis, Module.Basis.prod_apply, stackMap_apply, basis_eq_basisWord,
+    ← regular_apply, col3, Matrix.fromRows, Matrix.of, T, U]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:135:18: This simp argument is unused:
+  Matrix.fromCols
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [row3, FiniteKoszul16.castMat, V_eqInt, T_eqInt, U_eqInt, castMatrix]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:147:19: This simp argument is unused:
+  row3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [skew3, Matrix.fromRows, Matrix.of, Sum.elim, Matrix.fromCols, FiniteKoszul16.castMat, V_eqInt, T_eqInt,
+    U_eqInt, castMatrix]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:147:25: This simp argument is unused:
+  Matrix.fromRows
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [skew3, row3, Matrix.of, Sum.elim, Matrix.fromCols, FiniteKoszul16.castMat, V_eqInt, T_eqInt, U_eqInt,
+    castMatrix]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:147:42: This simp argument is unused:
+  Matrix.of
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [skew3, row3, Matrix.fromRows, Sum.elim, Matrix.fromCols, FiniteKoszul16.castMat, V_eqInt, T_eqInt,
+    U_eqInt, castMatrix]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:147:53: This simp argument is unused:
+  Sum.elim
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [skew3, row3, Matrix.fromRows, Matrix.of, Matrix.fromCols, FiniteKoszul16.castMat, V_eqInt, T_eqInt,
+    U_eqInt, castMatrix]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:147:63: This simp argument is unused:
+  Matrix.fromCols
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [skew3, row3, Matrix.fromRows, Matrix.of, Sum.elim, FiniteKoszul16.castMat, V_eqInt, T_eqInt, U_eqInt,
+    castMatrix]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:159:18: This simp argument is unused:
+  Matrix.fromRows
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [col3, Matrix.of, Sum.elim, FiniteKoszul16.castMat, V_eqInt, T_eqInt, U_eqInt, castMatrix]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:159:35: This simp argument is unused:
+  Matrix.of
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [col3, Matrix.fromRows, Sum.elim, FiniteKoszul16.castMat, V_eqInt, T_eqInt, U_eqInt, castMatrix]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Gerstenhaber/LocalTorCounterexample/ActualRanks16.lean:159:46: This simp argument is unused:
+  Sum.elim
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [col3, Matrix.fromRows, Matrix.of, FiniteKoszul16.castMat, V_eqInt, T_eqInt, U_eqInt, castMatrix]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ℹ [6828/6829] Replayed Gerstenhaber.LocalTorCounterexample.Counterexample16Audit
+info: Gerstenhaber/LocalTorCounterexample/Counterexample16Audit.lean:5:0: theorem Gerstenhaber.LocalTorCounterexample.Counterexample16.actual_local_tor_counterexample : IsRegularLocalRing
+    Gerstenhaber.LocalTorCounterexample.R ∧
+  ringKrullDim Gerstenhaber.LocalTorCounterexample.R = 4 ∧
+    (∃ rs,
+        rs.length = 3 ∧
+          RingTheory.Sequence.IsRegular Gerstenhaber.LocalTorCounterexample.R rs ∧
+            Ideal.ofList rs = Gerstenhaber.LocalTorCounterexample.Counterexample16.I16) ∧
+      (∃ rs,
+          rs.length = 4 ∧
+            RingTheory.Sequence.IsRegular Gerstenhaber.LocalTorCounterexample.R rs ∧
+              Ideal.ofList rs = Gerstenhaber.LocalTorCounterexample.Counterexample16.J16) ∧
+        Gerstenhaber.LocalTorCounterexample.Counterexample16.I16 ⊔
+              Gerstenhaber.LocalTorCounterexample.Counterexample16.J16 ≠
+            ⊤ ∧
+          (Gerstenhaber.LocalTorCounterexample.Counterexample16.I16 ⊔
+                  Gerstenhaber.LocalTorCounterexample.Counterexample16.J16).radical =
+              IsLocalRing.maximalIdeal Gerstenhaber.LocalTorCounterexample.R ∧
+            Module.length Gerstenhaber.LocalTorCounterexample.R
+                  (Gerstenhaber.LocalTorCounterexample.R ⧸
+                    Gerstenhaber.LocalTorCounterexample.Counterexample16.I16 ⊔
+                      Gerstenhaber.LocalTorCounterexample.Counterexample16.J16) =
+                8 ∧
+              Module.length Gerstenhaber.LocalTorCounterexample.R
+                    ↑(Gerstenhaber.LocalTorCounterexample.TorFirst
+                        (↧(Gerstenhaber.LocalTorCounterexample.R ⧸
+                            Gerstenhaber.LocalTorCounterexample.Counterexample16.I16))
+                        (↧(Gerstenhaber.LocalTorCounterexample.R ⧸
+                            Gerstenhaber.LocalTorCounterexample.Counterexample16.J16))
+                        1) =
+                  22 ∧
+                Module.length Gerstenhaber.LocalTorCounterexample.R
+                    ↑(Gerstenhaber.LocalTorCounterexample.TorFirst
+                        (↧(Gerstenhaber.LocalTorCounterexample.R ⧸
+                            Gerstenhaber.LocalTorCounterexample.Counterexample16.I16))
+                        (↧(Gerstenhaber.LocalTorCounterexample.R ⧸
+                            Gerstenhaber.LocalTorCounterexample.Counterexample16.J16))
+                        1) <
+                  3 *
+                    Module.length Gerstenhaber.LocalTorCounterexample.R
+                      (Gerstenhaber.LocalTorCounterexample.R ⧸
+                        Gerstenhaber.LocalTorCounterexample.Counterexample16.I16 ⊔
+                          Gerstenhaber.LocalTorCounterexample.Counterexample16.J16) :=
+<not imported>
+info: Gerstenhaber/LocalTorCounterexample/Counterexample16Audit.lean:6:0: @[expose] def Gerstenhaber.LocalTorCounterexample.Counterexample16.LocalTorOneLowerBound : Prop :=
+∀ (I J : Ideal Gerstenhaber.LocalTorCounterexample.R),
+  (∃ rs, rs.length = 3 ∧ RingTheory.Sequence.IsRegular Gerstenhaber.LocalTorCounterexample.R rs ∧ Ideal.ofList rs = I) →
+    (∃ rs,
+        rs.length = 4 ∧ RingTheory.Sequence.IsRegular Gerstenhaber.LocalTorCounterexample.R rs ∧ Ideal.ofList rs = J) →
+      I ⊔ J ≠ ⊤ →
+        (I ⊔ J).radical = IsLocalRing.maximalIdeal Gerstenhaber.LocalTorCounterexample.R →
+          3 * Module.length Gerstenhaber.LocalTorCounterexample.R (Gerstenhaber.LocalTorCounterexample.R ⧸ I ⊔ J) ≤
+            Module.length Gerstenhaber.LocalTorCounterexample.R
+              ↑(Gerstenhaber.LocalTorCounterexample.TorFirst (↧(Gerstenhaber.LocalTorCounterexample.R ⧸ I))
+                  (↧(Gerstenhaber.LocalTorCounterexample.R ⧸ J)) 1)
+info: Gerstenhaber/LocalTorCounterexample/Counterexample16Audit.lean:7:0: 'Gerstenhaber.LocalTorCounterexample.Counterexample16.actualTorOne_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Gerstenhaber/LocalTorCounterexample/Counterexample16Audit.lean:8:0: 'Gerstenhaber.LocalTorCounterexample.Counterexample16.commonQuotient_length_eight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Gerstenhaber/LocalTorCounterexample/Counterexample16Audit.lean:9:0: 'Gerstenhaber.LocalTorCounterexample.Counterexample16.actualTorOne_lt_three_common' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Gerstenhaber/LocalTorCounterexample/Counterexample16Audit.lean:10:0: 'Gerstenhaber.LocalTorCounterexample.Counterexample16.actual_local_tor_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Gerstenhaber/LocalTorCounterexample/Counterexample16Audit.lean:11:0: 'Gerstenhaber.LocalTorCounterexample.Counterexample16.local_tor_one_lower_bound_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Gerstenhaber/LocalTorCounterexample/Counterexample16Audit.lean:12:0: 'Gerstenhaber.LocalTorCounterexample.Counterexample16.actualTor_finite_rat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Gerstenhaber/LocalTorCounterexample/Counterexample16Audit.lean:13:0: 'Gerstenhaber.LocalTorCounterexample.Counterexample16.actualTor_length_table' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Gerstenhaber/LocalTorCounterexample/Counterexample16Audit.lean:14:0: 'Gerstenhaber.LocalTorCounterexample.Counterexample16.actualTor_length_high' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Gerstenhaber/LocalTorCounterexample/Counterexample16Audit.lean:15:0: 'Gerstenhaber.LocalTorCounterexample.Counterexample16.actualTor_total_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Gerstenhaber/LocalTorCounterexample/Counterexample16Audit.lean:16:0: 'Gerstenhaber.LocalTorCounterexample.Counterexample16.actualTor_total_lt_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Gerstenhaber/LocalTorCounterexample/Counterexample16Audit.lean:17:0: 'Gerstenhaber.LocalTorCounterexample.Counterexample16.local_tor_total_lower_bound_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Build completed successfully (6829 jobs).

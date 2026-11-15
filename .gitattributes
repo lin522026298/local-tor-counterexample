@@ -1,0 +1,2 @@
+# Preserve the exact accepted source bytes across Windows and Linux.
+* -text

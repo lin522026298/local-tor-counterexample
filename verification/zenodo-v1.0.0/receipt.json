@@ -1,0 +1,101 @@
+{
+  "checked_at_utc": "2026-11-14T13:04:33.623089+00:00",
+  "accepted": true,
+  "toolchain": "leanprover/lean4:v4.36.0-rc2",
+  "actual_lean_version": "Lean (version 4.36.0-rc2, x86_64-w64-windows-gnu, commit b35cb10cf2ced51a2fd1880cfdbf75c71ab7a35a, Release)",
+  "config_sha256": {
+    "lean-toolchain": "11c697aebe5b539d74f5069e497a588e7dfab1c4eeb74313f28357e351c55ca3",
+    "lake-manifest.json": "7619243bb824c928b94de0be435df73bdd1cd6213e8c32151f3e0a1666bbff80",
+    "lakefile.lean": "13bb8b6a2a20aac65d60bb5284e6d9f1653d496be6f5915975c32b9ea5c565a8"
+  },
+  "verifier_sha256": "d96c276793117917bd8418e56ffbb2621710462baa252b910483ba2ea30c5f47",
+  "mathlib_rev": "07977d2921637684e9ecdf70fc1927570233637d",
+  "source_files": 17,
+  "source_mismatches": [],
+  "forbidden_constructs": [],
+  "terminal_axioms": {
+    "Gerstenhaber.LocalTorCounterexample.Counterexample16.actualTorOne_length": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Gerstenhaber.LocalTorCounterexample.Counterexample16.commonQuotient_length_eight": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Gerstenhaber.LocalTorCounterexample.Counterexample16.actualTorOne_lt_three_common": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Gerstenhaber.LocalTorCounterexample.Counterexample16.actual_local_tor_counterexample": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Gerstenhaber.LocalTorCounterexample.Counterexample16.local_tor_one_lower_bound_false": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Gerstenhaber.LocalTorCounterexample.Counterexample16.actualTor_finite_rat": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Gerstenhaber.LocalTorCounterexample.Counterexample16.actualTor_length_table": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Gerstenhaber.LocalTorCounterexample.Counterexample16.actualTor_length_high": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Gerstenhaber.LocalTorCounterexample.Counterexample16.actualTor_total_length": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Gerstenhaber.LocalTorCounterexample.Counterexample16.actualTor_total_lt_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Gerstenhaber.LocalTorCounterexample.Counterexample16.local_tor_total_lower_bound_false": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "unexpected_axioms": [],
+  "checks": [
+    {
+      "name": "build",
+      "exit_code": 0,
+      "seconds": 5.453,
+      "log": "verification/current/build.txt",
+      "log_sha256": "22b99dcfd29a28bce4f09fc5230a4ce5cfe0f19badf02183847a9c27479b1c3a",
+      "warnings": 56
+    },
+    {
+      "name": "fresh_endpoint_1",
+      "exit_code": 0,
+      "seconds": 15.547,
+      "log": "verification/current/fresh_endpoint_1.txt",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "warnings": 0
+    },
+    {
+      "name": "axioms",
+      "exit_code": 0,
+      "seconds": 13.078,
+      "log": "verification/current/axioms.txt",
+      "log_sha256": "29b4e416efe90c0372a43331650db2ed01f99c6025eca34b49628ec2efe33c7c",
+      "warnings": 0
+    }
+  ],
+  "elapsed_seconds": 36.531
+}

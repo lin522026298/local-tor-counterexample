@@ -1,0 +1,87 @@
+theorem Gerstenhaber.LocalTorCounterexample.Counterexample16.actual_local_tor_counterexample : IsRegularLocalRing
+    Gerstenhaber.LocalTorCounterexample.R ∧
+  ringKrullDim Gerstenhaber.LocalTorCounterexample.R = 4 ∧
+    (∃ rs,
+        rs.length = 3 ∧
+          RingTheory.Sequence.IsRegular Gerstenhaber.LocalTorCounterexample.R rs ∧
+            Ideal.ofList rs = Gerstenhaber.LocalTorCounterexample.Counterexample16.I16) ∧
+      (∃ rs,
+          rs.length = 4 ∧
+            RingTheory.Sequence.IsRegular Gerstenhaber.LocalTorCounterexample.R rs ∧
+              Ideal.ofList rs = Gerstenhaber.LocalTorCounterexample.Counterexample16.J16) ∧
+        Gerstenhaber.LocalTorCounterexample.Counterexample16.I16 ⊔
+              Gerstenhaber.LocalTorCounterexample.Counterexample16.J16 ≠
+            ⊤ ∧
+          (Gerstenhaber.LocalTorCounterexample.Counterexample16.I16 ⊔
+                  Gerstenhaber.LocalTorCounterexample.Counterexample16.J16).radical =
+              IsLocalRing.maximalIdeal Gerstenhaber.LocalTorCounterexample.R ∧
+            Module.length Gerstenhaber.LocalTorCounterexample.R
+                  (Gerstenhaber.LocalTorCounterexample.R ⧸
+                    Gerstenhaber.LocalTorCounterexample.Counterexample16.I16 ⊔
+                      Gerstenhaber.LocalTorCounterexample.Counterexample16.J16) =
+                8 ∧
+              Module.length Gerstenhaber.LocalTorCounterexample.R
+                    ↑(Gerstenhaber.LocalTorCounterexample.TorFirst
+                        (↧(Gerstenhaber.LocalTorCounterexample.R ⧸
+                            Gerstenhaber.LocalTorCounterexample.Counterexample16.I16))
+                        (↧(Gerstenhaber.LocalTorCounterexample.R ⧸
+                            Gerstenhaber.LocalTorCounterexample.Counterexample16.J16))
+                        1) =
+                  22 ∧
+                Module.length Gerstenhaber.LocalTorCounterexample.R
+                    ↑(Gerstenhaber.LocalTorCounterexample.TorFirst
+                        (↧(Gerstenhaber.LocalTorCounterexample.R ⧸
+                            Gerstenhaber.LocalTorCounterexample.Counterexample16.I16))
+                        (↧(Gerstenhaber.LocalTorCounterexample.R ⧸
+                            Gerstenhaber.LocalTorCounterexample.Counterexample16.J16))
+                        1) <
+                  3 *
+                    Module.length Gerstenhaber.LocalTorCounterexample.R
+                      (Gerstenhaber.LocalTorCounterexample.R ⧸
+                        Gerstenhaber.LocalTorCounterexample.Counterexample16.I16 ⊔
+                          Gerstenhaber.LocalTorCounterexample.Counterexample16.J16) :=
+<not imported>
+@[expose] def Gerstenhaber.LocalTorCounterexample.Counterexample16.LocalTorOneLowerBound : Prop :=
+∀ (I J : Ideal Gerstenhaber.LocalTorCounterexample.R),
+  (∃ rs, rs.length = 3 ∧ RingTheory.Sequence.IsRegular Gerstenhaber.LocalTorCounterexample.R rs ∧ Ideal.ofList rs = I) →
+    (∃ rs,
+        rs.length = 4 ∧ RingTheory.Sequence.IsRegular Gerstenhaber.LocalTorCounterexample.R rs ∧ Ideal.ofList rs = J) →
+      I ⊔ J ≠ ⊤ →
+        (I ⊔ J).radical = IsLocalRing.maximalIdeal Gerstenhaber.LocalTorCounterexample.R →
+          3 * Module.length Gerstenhaber.LocalTorCounterexample.R (Gerstenhaber.LocalTorCounterexample.R ⧸ I ⊔ J) ≤
+            Module.length Gerstenhaber.LocalTorCounterexample.R
+              ↑(Gerstenhaber.LocalTorCounterexample.TorFirst (↧(Gerstenhaber.LocalTorCounterexample.R ⧸ I))
+                  (↧(Gerstenhaber.LocalTorCounterexample.R ⧸ J)) 1)
+'Gerstenhaber.LocalTorCounterexample.Counterexample16.actualTorOne_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Gerstenhaber.LocalTorCounterexample.Counterexample16.commonQuotient_length_eight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Gerstenhaber.LocalTorCounterexample.Counterexample16.actualTorOne_lt_three_common' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Gerstenhaber.LocalTorCounterexample.Counterexample16.actual_local_tor_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Gerstenhaber.LocalTorCounterexample.Counterexample16.local_tor_one_lower_bound_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Gerstenhaber.LocalTorCounterexample.Counterexample16.actualTor_finite_rat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Gerstenhaber.LocalTorCounterexample.Counterexample16.actualTor_length_table' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Gerstenhaber.LocalTorCounterexample.Counterexample16.actualTor_length_high' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Gerstenhaber.LocalTorCounterexample.Counterexample16.actualTor_total_length' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Gerstenhaber.LocalTorCounterexample.Counterexample16.actualTor_total_lt_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Gerstenhaber.LocalTorCounterexample.Counterexample16.local_tor_total_lower_bound_false' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

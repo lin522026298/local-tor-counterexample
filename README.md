@@ -2,6 +2,8 @@
 
 [![Check Lean proof](https://github.com/lin522026298/local-tor-counterexample/actions/workflows/lean.yml/badge.svg)](https://github.com/lin522026298/local-tor-counterexample/actions/workflows/lean.yml)
 
+[Read the paper](paper/main.pdf) · [Hexagon 2611.01099v1](https://hexagonmath.org/2611.01099v1) · [Zenodo DOI](https://doi.org/10.5281/zenodo.24242080)
+
 This repository contains the paper and its Lean 4 proof companion.
 
 ## Reproduce the proof
